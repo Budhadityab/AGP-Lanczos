@@ -1,0 +1,9 @@
+AGPIntIsing10 final order max relative error 3.6856034102005134e-15 at 1.06
+XXZ06 final order max relative error 1.0870229839383811e-14 at 0.24
+XXZ08 final order max relative error 0.007051518210788784 at 2.89
+AGPChaIsing062 final order max relative error 1.9097173167905166e-06 at 3.0
+AGPChaIsing082 final order max relative error 0.9237453330129127 at 3.0
+XXZ08 N89 maximum grid relative error 0.03529228208213269
+100-digit cross-check 0.15 relative discrepancies 1.8159166142553587e-14 4.7639467335822066e-15
+100-digit cross-check 2.89 relative discrepancies 3.103779367907928e-14 1.9846483509142092e-15
+All data validation checks passed.
